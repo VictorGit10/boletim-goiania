@@ -1,0 +1,960 @@
+{
+ "emissao": "2026-11-29",
+ "fontes": {
+  "openmeteo": {
+   "status": "ok",
+   "coletado_em": "2026-11-29T15:02:51-03:00",
+   "series": {
+    "om_best_match": {
+     "rotulo": "Open-Meteo (melhor combinação)",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 30.0,
+       "tmin": 21.3,
+       "chuva": 6.7,
+       "prob": 84,
+       "umid_min": 57,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 31.2,
+       "tmin": 20.6,
+       "chuva": 0.3,
+       "prob": 22,
+       "umid_min": 43,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 31.7,
+       "tmin": 21.6,
+       "chuva": 0.0,
+       "prob": 25,
+       "umid_min": 43,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 31.1,
+       "tmin": 21.1,
+       "chuva": 4.9,
+       "prob": 41,
+       "umid_min": 46,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 31.2,
+       "tmin": 20.6,
+       "chuva": 3.6,
+       "prob": 82,
+       "umid_min": 50,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 30.6,
+       "tmin": 21.1,
+       "chuva": 5.4,
+       "prob": 75,
+       "umid_min": 59,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 29.5,
+       "tmin": 21.7,
+       "chuva": 3.6,
+       "prob": 91,
+       "umid_min": 70,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-06",
+       "tmax": 29.3,
+       "tmin": 21.5,
+       "chuva": 21.6,
+       "prob": 88,
+       "umid_min": 75,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-07",
+       "tmax": 28.2,
+       "tmin": 21.5,
+       "chuva": 9.0,
+       "prob": 93,
+       "umid_min": 79,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-08",
+       "tmax": 27.5,
+       "tmin": 21.2,
+       "chuva": 17.0,
+       "prob": 88,
+       "umid_min": 73,
+       "resumo": null
+      }
+     ]
+    },
+    "om_ecmwf_ifs025": {
+     "rotulo": "ECMWF IFS",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 30.0,
+       "tmin": 21.1,
+       "chuva": 5.8,
+       "prob": 84,
+       "umid_min": 58,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 31.2,
+       "tmin": 20.8,
+       "chuva": 0.3,
+       "prob": 22,
+       "umid_min": 43,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 31.6,
+       "tmin": 21.7,
+       "chuva": 0.1,
+       "prob": 25,
+       "umid_min": 43,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 31.2,
+       "tmin": 21.3,
+       "chuva": 1.4,
+       "prob": 41,
+       "umid_min": 45,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 31.0,
+       "tmin": 20.8,
+       "chuva": 5.3,
+       "prob": 82,
+       "umid_min": 51,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 30.4,
+       "tmin": 21.2,
+       "chuva": 11.1,
+       "prob": 75,
+       "umid_min": 63,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 30.0,
+       "tmin": 21.8,
+       "chuva": 5.4,
+       "prob": 91,
+       "umid_min": 74,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-06",
+       "tmax": 29.5,
+       "tmin": 21.5,
+       "chuva": 20.4,
+       "prob": 88,
+       "umid_min": 76,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-07",
+       "tmax": 28.6,
+       "tmin": 21.7,
+       "chuva": 9.4,
+       "prob": 93,
+       "umid_min": 78,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-08",
+       "tmax": 27.7,
+       "tmin": 21.4,
+       "chuva": 15.8,
+       "prob": 88,
+       "umid_min": 72,
+       "resumo": null
+      }
+     ]
+    },
+    "om_ecmwf_aifs025_single": {
+     "rotulo": "ECMWF AIFS (IA)",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 31.3,
+       "tmin": 21.4,
+       "chuva": 0.7,
+       "prob": null,
+       "umid_min": 49,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 30.3,
+       "tmin": 21.9,
+       "chuva": 2.3,
+       "prob": null,
+       "umid_min": 54,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 31.2,
+       "tmin": 21.6,
+       "chuva": 2.4,
+       "prob": null,
+       "umid_min": 51,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 29.4,
+       "tmin": 21.8,
+       "chuva": 3.5,
+       "prob": null,
+       "umid_min": 57,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 28.5,
+       "tmin": 21.2,
+       "chuva": 7.3,
+       "prob": null,
+       "umid_min": 62,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 28.5,
+       "tmin": 21.0,
+       "chuva": 7.9,
+       "prob": null,
+       "umid_min": 62,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 26.7,
+       "tmin": 21.2,
+       "chuva": 11.5,
+       "prob": null,
+       "umid_min": 69,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-06",
+       "tmax": 26.9,
+       "tmin": 21.1,
+       "chuva": 12.2,
+       "prob": null,
+       "umid_min": 69,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-07",
+       "tmax": 27.0,
+       "tmin": 21.0,
+       "chuva": 10.9,
+       "prob": null,
+       "umid_min": 68,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-08",
+       "tmax": 28.6,
+       "tmin": 20.9,
+       "chuva": 8.7,
+       "prob": null,
+       "umid_min": 61,
+       "resumo": null
+      }
+     ]
+    },
+    "om_gfs_seamless": {
+     "rotulo": "GFS · NOAA",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 32.7,
+       "tmin": 20.8,
+       "chuva": 0.3,
+       "prob": 29,
+       "umid_min": 40,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 33.7,
+       "tmin": 21.9,
+       "chuva": 0.0,
+       "prob": 16,
+       "umid_min": 32,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 34.2,
+       "tmin": 22.4,
+       "chuva": 0.0,
+       "prob": 6,
+       "umid_min": 31,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 34.0,
+       "tmin": 20.7,
+       "chuva": 3.0,
+       "prob": 28,
+       "umid_min": 31,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 31.0,
+       "tmin": 20.4,
+       "chuva": 0.9,
+       "prob": 26,
+       "umid_min": 44,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 35.0,
+       "tmin": 21.3,
+       "chuva": 0.6,
+       "prob": 38,
+       "umid_min": 31,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 30.2,
+       "tmin": 20.6,
+       "chuva": 7.1,
+       "prob": 48,
+       "umid_min": 48,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-06",
+       "tmax": 21.4,
+       "tmin": 20.3,
+       "chuva": 14.2,
+       "prob": 58,
+       "umid_min": 91,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-07",
+       "tmax": 27.7,
+       "tmin": 19.6,
+       "chuva": 0.8,
+       "prob": 58,
+       "umid_min": 54,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-08",
+       "tmax": 23.0,
+       "tmin": 20.3,
+       "chuva": 5.2,
+       "prob": 46,
+       "umid_min": 82,
+       "resumo": null
+      }
+     ]
+    },
+    "om_icon_seamless": {
+     "rotulo": "ICON · DWD",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 31.5,
+       "tmin": 22.1,
+       "chuva": 0.1,
+       "prob": 8,
+       "umid_min": 48,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 31.9,
+       "tmin": 23.3,
+       "chuva": 0.0,
+       "prob": 5,
+       "umid_min": 46,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 32.8,
+       "tmin": 22.1,
+       "chuva": 0.0,
+       "prob": 5,
+       "umid_min": 41,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 33.5,
+       "tmin": 22.5,
+       "chuva": 0.0,
+       "prob": 43,
+       "umid_min": 37,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 32.6,
+       "tmin": 23.7,
+       "chuva": 0.3,
+       "prob": 45,
+       "umid_min": 47,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 30.1,
+       "tmin": 23.6,
+       "chuva": 10.1,
+       "prob": 80,
+       "umid_min": 68,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 29.4,
+       "tmin": 22.9,
+       "chuva": 17.8,
+       "prob": 90,
+       "umid_min": 67,
+       "resumo": null
+      }
+     ]
+    },
+    "om_gem_seamless": {
+     "rotulo": "GEM · Canadá",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 30.9,
+       "tmin": 22.0,
+       "chuva": 0.0,
+       "prob": 31,
+       "umid_min": 56,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 31.4,
+       "tmin": 20.2,
+       "chuva": 0.0,
+       "prob": 33,
+       "umid_min": 56,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 31.1,
+       "tmin": 21.8,
+       "chuva": 6.3,
+       "prob": 48,
+       "umid_min": 58,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 31.1,
+       "tmin": 20.8,
+       "chuva": 4.8,
+       "prob": 57,
+       "umid_min": 60,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 32.1,
+       "tmin": 19.7,
+       "chuva": 6.3,
+       "prob": 50,
+       "umid_min": 56,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 26.6,
+       "tmin": 20.0,
+       "chuva": 19.2,
+       "prob": 48,
+       "umid_min": 81,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 24.9,
+       "tmin": 20.4,
+       "chuva": 12.6,
+       "prob": 57,
+       "umid_min": 82,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-06",
+       "tmax": 26.7,
+       "tmin": 19.6,
+       "chuva": 12.8,
+       "prob": 39,
+       "umid_min": 79,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-07",
+       "tmax": 28.5,
+       "tmin": 18.3,
+       "chuva": 10.5,
+       "prob": 43,
+       "umid_min": 72,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-08",
+       "tmax": 28.8,
+       "tmin": 19.6,
+       "chuva": 11.8,
+       "prob": 71,
+       "umid_min": 72,
+       "resumo": null
+      }
+     ]
+    },
+    "om_jma_seamless": {
+     "rotulo": "JMA · Japão",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 31.1,
+       "tmin": 23.7,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 47,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 33.9,
+       "tmin": 23.3,
+       "chuva": 0.4,
+       "prob": null,
+       "umid_min": 36,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 32.0,
+       "tmin": 23.8,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 49,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 26.9,
+       "tmin": 22.5,
+       "chuva": 12.6,
+       "prob": null,
+       "umid_min": 80,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 27.5,
+       "tmin": 22.1,
+       "chuva": 10.5,
+       "prob": null,
+       "umid_min": 74,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 28.8,
+       "tmin": 22.1,
+       "chuva": 7.7,
+       "prob": null,
+       "umid_min": 67,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 26.8,
+       "tmin": 22.6,
+       "chuva": 13.3,
+       "prob": null,
+       "umid_min": 81,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-06",
+       "tmax": 26.3,
+       "tmin": 22.4,
+       "chuva": 21.9,
+       "prob": null,
+       "umid_min": 80,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-07",
+       "tmax": 26.1,
+       "tmin": 22.3,
+       "chuva": 14.1,
+       "prob": null,
+       "umid_min": 81,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-08",
+       "tmax": 28.9,
+       "tmin": 22.1,
+       "chuva": 11.0,
+       "prob": null,
+       "umid_min": 61,
+       "resumo": null
+      }
+     ]
+    },
+    "om_meteofrance_seamless": {
+     "rotulo": "Météo-France",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 30.5,
+       "tmin": 21.2,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 55,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 32.8,
+       "tmin": 21.8,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 42,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 33.4,
+       "tmin": 21.7,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 34,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 33.4,
+       "tmin": 23.3,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 43,
+       "resumo": null
+      }
+     ]
+    },
+    "om_ukmo_seamless": {
+     "rotulo": "UKMO · Reino Unido",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 30.9,
+       "tmin": 21.0,
+       "chuva": 0.4,
+       "prob": 28,
+       "umid_min": 44,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 32.6,
+       "tmin": 21.4,
+       "chuva": 0.2,
+       "prob": 11,
+       "umid_min": 34,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 33.4,
+       "tmin": 21.4,
+       "chuva": 0.0,
+       "prob": 6,
+       "umid_min": 31,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 33.4,
+       "tmin": 22.4,
+       "chuva": 0.0,
+       "prob": 11,
+       "umid_min": 35,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 33.3,
+       "tmin": 22.4,
+       "chuva": 0.0,
+       "prob": 22,
+       "umid_min": 35,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 32.0,
+       "tmin": 23.3,
+       "chuva": 0.3,
+       "prob": 33,
+       "umid_min": 42,
+       "resumo": null
+      }
+     ]
+    },
+    "om_cma_grapes_global": {
+     "rotulo": "CMA · China",
+     "grupo": "Global · via Open-Meteo",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 32.4,
+       "tmin": 23.6,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 40,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 33.4,
+       "tmin": 24.1,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 32,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 33.2,
+       "tmin": 23.6,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 28,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 33.7,
+       "tmin": 22.7,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 25,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 34.6,
+       "tmin": 24.1,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": 25,
+       "resumo": null
+      }
+     ]
+    }
+   }
+  },
+  "cempa": {
+   "status": "ok",
+   "coletado_em": "2026-11-29T15:03:00-03:00",
+   "rodada": "2026112900",
+   "series": {
+    "cempa": {
+     "rotulo": "CEMPA-Cerrado · BRAMS 5 km",
+     "grupo": "Regional · UFG",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 32.5,
+       "tmin": 21.1,
+       "chuva": 1.4,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 33.6,
+       "tmin": 21.5,
+       "chuva": 0.2,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 33.0,
+       "tmin": 21.7,
+       "chuva": 0.5,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 33.1,
+       "tmin": 20.6,
+       "chuva": 10.1,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 30.7,
+       "tmin": 20.6,
+       "chuva": 8.7,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-04",
+       "tmax": 31.7,
+       "tmin": 21.1,
+       "chuva": 10.7,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-05",
+       "tmax": 28.4,
+       "tmin": 20.9,
+       "chuva": 35.3,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-06",
+       "tmax": 23.6,
+       "tmin": 19.9,
+       "chuva": 37.6,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-07",
+       "tmax": 25.2,
+       "tmin": 19.9,
+       "chuva": 8.2,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      }
+     ]
+    }
+   }
+  },
+  "inmet": {
+   "status": "ok",
+   "coletado_em": "2026-11-29T15:03:01-03:00",
+   "series": {
+    "inmet": {
+     "rotulo": "INMET · previsão oficial",
+     "grupo": "Oficial",
+     "dias": [
+      {
+       "dia": "2026-11-29",
+       "tmax": 31.0,
+       "tmin": 22.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 50.0,
+       "resumo": "manhã: Muitas nuvens com possibilidade de chuva isolada · tarde: Muitas nuvens · noite: Poucas nuvens"
+      },
+      {
+       "dia": "2026-11-30",
+       "tmax": 33.0,
+       "tmin": 20.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 35.0,
+       "resumo": "manhã: Muitas nuvens com possibilidade de chuva isolada · tarde: Muitas nuvens com possibilidade de chuva isolada · noite: Muitas nuvens com possibilidade de chuva isolada"
+      },
+      {
+       "dia": "2026-12-01",
+       "tmax": 33.0,
+       "tmin": 21.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 35.0,
+       "resumo": "Muitas nuvens"
+      },
+      {
+       "dia": "2026-12-02",
+       "tmax": 33.0,
+       "tmin": 21.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 40.0,
+       "resumo": "Muitas nuvens com possibilidade de chuva isolada"
+      },
+      {
+       "dia": "2026-12-03",
+       "tmax": 32.0,
+       "tmin": 22.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 50.0,
+       "resumo": "Muitas nuvens com possibilidade de chuva isolada"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
