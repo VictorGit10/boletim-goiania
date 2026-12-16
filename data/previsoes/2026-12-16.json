@@ -873,10 +873,61 @@
    }
   },
   "inmet": {
-   "status": "erro",
-   "erro": "falhou após 3 tentativas: https://apiprevmet3.inmet.gov.br/previsao/5208707 (<urlopen error timed out>)",
-   "coletado_em": "2026-12-16T01:31:11-03:00",
-   "series": {}
+   "status": "ok",
+   "coletado_em": "2026-12-16T03:44:46-03:00",
+   "series": {
+    "inmet": {
+     "rotulo": "INMET · previsão oficial",
+     "grupo": "Oficial",
+     "dias": [
+      {
+       "dia": "2026-12-16",
+       "tmax": 30.0,
+       "tmin": 23.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 60.0,
+       "resumo": "manhã: Muitas nuvens com chuva isolada · tarde: Muitas nuvens com pancadas de chuva isoladas · noite: Muitas nuvens com chuva isolada"
+      },
+      {
+       "dia": "2026-12-17",
+       "tmax": 30.0,
+       "tmin": 23.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 60.0,
+       "resumo": "manhã: Encoberto com chuvisco · tarde: Encoberto com chuvisco · noite: Encoberto"
+      },
+      {
+       "dia": "2026-12-18",
+       "tmax": 28.0,
+       "tmin": 22.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 60.0,
+       "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas"
+      },
+      {
+       "dia": "2026-12-19",
+       "tmax": 31.0,
+       "tmin": 23.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 60.0,
+       "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas"
+      },
+      {
+       "dia": "2026-12-20",
+       "tmax": 32.0,
+       "tmin": 23.0,
+       "chuva": null,
+       "prob": null,
+       "umid_min": 60.0,
+       "resumo": "Encoberto com chuvisco"
+      }
+     ]
+    }
+   }
   }
  }
 }
