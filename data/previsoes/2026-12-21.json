@@ -902,7 +902,7 @@
   "inmet": {
    "status": "erro",
    "erro": "falhou após 3 tentativas: https://apiprevmet3.inmet.gov.br/previsao/5208707 (<urlopen error timed out>)",
-   "coletado_em": "2026-12-21T16:20:10-03:00",
+   "coletado_em": "2026-12-21T18:51:27-03:00",
    "series": {}
   }
  }
