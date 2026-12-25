@@ -1,0 +1,111 @@
+{
+ "emissao": "2026-12-25",
+ "fontes": {
+  "openmeteo": {
+   "status": "erro",
+   "erro": "falhou após 3 tentativas: https://api.open-meteo.com/v1/forecast?latitude=-16.68&longitude=-49.25&models=best_match,ecmwf_ifs025,ecmwf_aifs025_single,gfs_seamless,icon_seamless,gem_seamless,jma_seamless,meteofrance_seamless,ukmo_seamless,cma_grapes_global&timezone=America%2FSao_Paulo&daily=temperatu",
+   "coletado_em": "2026-12-25T13:43:53-03:00",
+   "series": {}
+  },
+  "cempa": {
+   "status": "ok",
+   "coletado_em": "2026-12-25T13:44:02-03:00",
+   "rodada": "2026122500",
+   "series": {
+    "cempa": {
+     "rotulo": "CEMPA-Cerrado · BRAMS 5 km",
+     "grupo": "Regional · UFG",
+     "dias": [
+      {
+       "dia": "2026-12-25",
+       "tmax": 35.2,
+       "tmin": 21.4,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-26",
+       "tmax": 35.1,
+       "tmin": 21.2,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-27",
+       "tmax": 35.0,
+       "tmin": 21.9,
+       "chuva": 0.3,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-28",
+       "tmax": 33.5,
+       "tmin": 20.9,
+       "chuva": 5.6,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-29",
+       "tmax": 35.1,
+       "tmin": 20.7,
+       "chuva": 0.1,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-30",
+       "tmax": 35.6,
+       "tmin": 23.1,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2026-12-31",
+       "tmax": 35.9,
+       "tmin": 21.7,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2027-01-01",
+       "tmax": 37.1,
+       "tmin": 22.2,
+       "chuva": 0.0,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      },
+      {
+       "dia": "2027-01-02",
+       "tmax": 35.5,
+       "tmin": 23.1,
+       "chuva": 0.1,
+       "prob": null,
+       "umid_min": null,
+       "resumo": null
+      }
+     ]
+    }
+   }
+  },
+  "inmet": {
+   "status": "erro",
+   "erro": "falhou após 3 tentativas: https://apiprevmet3.inmet.gov.br/previsao/5208707 (<urlopen error timed out>)",
+   "coletado_em": "2026-12-25T13:47:20-03:00",
+   "series": {}
+  }
+ }
+}
